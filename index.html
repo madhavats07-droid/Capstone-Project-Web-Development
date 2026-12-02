@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EduPulse | Next-Gen E-Learning Platform (Pure HTML5 & CSS3)</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Hidden Root Checkbox for Pure-CSS Dark/Light Theme Toggle -->
+  <input type="checkbox" id="theme-toggle" class="sr-only">
+
+  <!-- Glassmorphism Navigation -->
+  <header class="navbar">
+    <a href="index.html" class="brand">⚡ EduPulse</a>
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">Explore Courses</a></li>
+      <li><a href="player.html">Classroom Player</a></li>
+      <li><a href="quiz.html">Skill Assessment</a></li>
+      <li><a href="dashboard.html">Student Analytics</a></li>
+    </ul>
+    <div class="nav-actions">
+      <label for="theme-toggle" class="theme-btn" title="Switch Theme"></label>
+      <a href="#enroll-modal" class="btn-primary">Enroll Free</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div>
+        <h1>Master <span class="gradient-text">Data Science & Full-Stack</span> Engineering</h1>
+        <p>
+          Interactive video classrooms, self-grading assessments, and visual mastery analytics—engineered with ultra-fast semantic HTML5 and modern CSS3 glassmorphism.
+        </p>
+        <div class="hero-cta">
+          <a href="#courses" class="btn-primary">Browse Catalog →</a>
+          <a href="player.html" class="btn-outline">▶ Launch Demo Lesson</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-item">
+            <h3>48+</h3>
+            <span>Specialized Tracks</span>
+          </div>
+          <div class="stat-item">
+            <h3>18.4k</h3>
+            <span>Active Learners</span>
+          </div>
+          <div class="stat-item">
+            <h3>99.4%</h3>
+            <span>Completion Score</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=80" alt="Students collaborating on laptops">
+        <div class="floating-card">
+          <div class="floating-dot"></div>
+          <div>
+            <strong style="display:block; font-size:0.95rem;">Live Cohort Open</strong>
+            <span style="font-size:0.82rem; color:var(--text-muted);">B.Tech CSE & Data Science Track</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pure-CSS Category Filter Section -->
+    <section id="courses">
+      <!-- Hidden Radio State Inputs -->
+      <input type="radio" name="course-filter" id="cat-all" class="sr-only" checked>
+      <input type="radio" name="course-filter" id="cat-ds" class="sr-only">
+      <input type="radio" name="course-filter" id="cat-web" class="sr-only">
+      <input type="radio" name="course-filter" id="cat-ai" class="sr-only">
+
+      <div class="section-header filter-bar">
+        <div>
+          <h2>Featured Capstone Tracks</h2>
+          <p style="color:var(--text-muted); margin-top:4px;">Filter instantly by Domain </p>
+        </div>
+        <div class="filter-controls">
+          <label for="cat-all" class="filter-label">All Courses (6)</label>
+          <label for="cat-ds" class="filter-label">Data Science</label>
+          <label for="cat-web" class="filter-label">Web Engineering</label>
+          <label for="cat-ai" class="filter-label">Applied AI</label>
+        </div>
+      </div>
+
+      <!-- Course Cards Grid -->
+      <div class="course-grid">
+
+        <!-- Card 1: Data Science -->
+        <article class="course-card" data-category="ds">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=80" alt="Data Science Analytics Dashboard">
+            <span class="card-tag">Data Science</span>
+          </div>
+          <div class="card-body">
+            <div class="card-meta">
+              <span>⏱ 18 Hours • 24 Lessons</span>
+              <span>⭐ 4.9</span>
+            </div>
+            <h3>Python for Data Science & Visual Analytics</h3>
+            <p>Master NumPy, Pandas data wrangling, statistical modeling, and publication-grade Matplotlib visualizations.</p>
+            <div class="instructor-row">
+              <div class="instructor-info">
+                <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=150&q=80" alt="Dr. Ananya Rao">
+                <span>Dr. Ananya Rao</span>
+              </div>
+              <a href="player.html" class="btn-outline" style="padding:7px 14px; font-size:0.82rem;">Start →</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 2: Web Engineering -->
+        <article class="course-card" data-category="web">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=800&q=80" alt="Modern Web UI Architecture">
+            <span class="card-tag">Web Engineering</span>
+          </div>
+          <div class="card-body">
+            <div class="card-meta">
+              <span>⏱ 14 Hours • 19 Lessons</span>
+              <span>⭐ 4.8</span>
+            </div>
+            <h3>Modern CSS3 Architecture & Glassmorphism UI</h3>
+            <p>Build responsive CSS Grid layouts, keyframe micro-interactions, and state machines using pure HTML5 and CSS3.</p>
+            <div class="instructor-row">
+              <div class="instructor-info">
+                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=150&q=80" alt="Rohan Verma">
+                <span>Rohan Verma</span>
+              </div>
+              <a href="player.html" class="btn-outline" style="padding:7px 14px; font-size:0.82rem;">Start →</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 3: Applied AI -->
+        <article class="course-card" data-category="ai">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=800&q=80" alt="Neural Networks and AI">
+            <span class="card-tag">Applied AI</span>
+          </div>
+          <div class="card-body">
+            <div class="card-meta">
+              <span>⏱ 22 Hours • 30 Lessons</span>
+              <span>⭐ 5.0</span>
+            </div>
+            <h3>Machine Learning & Predictive Modeling</h3>
+            <p>Train supervised classifiers, regression pipelines, and recommendation systems from scratch using Scikit-learn.</p>
+            <div class="instructor-row">
+              <div class="instructor-info">
+                <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=150&q=80" alt="Prof. Meera Nair">
+                <span>Prof. Meera Nair</span>
+              </div>
+              <a href="player.html" class="btn-outline" style="padding:7px 14px; font-size:0.82rem;">Start →</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 4: Data Science -->
+        <article class="course-card" data-category="ds">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1544383835-bda2bc66a55d?auto=format&fit=crop&w=800&q=80" alt="Relational Database SQL">
+            <span class="card-tag">Data Science</span>
+          </div>
+          <div class="card-body">
+            <div class="card-meta">
+              <span>⏱ 12 Hours • 16 Lessons</span>
+              <span>⭐ 4.9</span>
+            </div>
+            <h3>Relational Databases & MySQL Query Optimization</h3>
+            <p>Design normalized 3NF schemas, write complex window functions, and index large analytical datasets.</p>
+            <div class="instructor-row">
+              <div class="instructor-info">
+                <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=150&q=80" alt="Vikram Sethi">
+                <span>Vikram Sethi</span>
+              </div>
+              <a href="player.html" class="btn-outline" style="padding:7px 14px; font-size:0.82rem;">Start →</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 5: Web Engineering -->
+        <article class="course-card" data-category="web">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=80" alt="Operating Systems and Linux">
+            <span class="card-tag">Web Engineering</span>
+          </div>
+          <div class="card-body">
+            <div class="card-meta">
+              <span>⏱ 16 Hours • 20 Lessons</span>
+              <span>⭐ 4.7</span>
+            </div>
+            <h3>Linux Server Administration & Performance Auditing</h3>
+            <p>Master CLI process management (`htop`, `ps`, `df`), shell scripting, and zero-downtime static deployment.</p>
+            <div class="instructor-row">
+              <div class="instructor-info">
+                <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=150&q=80" alt="Kabir Malhotra">
+                <span>Kabir Malhotra</span>
+              </div>
+              <a href="player.html" class="btn-outline" style="padding:7px 14px; font-size:0.82rem;">Start →</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 6: Applied AI -->
+        <article class="course-card" data-category="ai">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=800&q=80" alt="Deep Learning Computer Vision">
+            <span class="card-tag">Applied AI</span>
+          </div>
+          <div class="card-body">
+            <div class="card-meta">
+              <span>⏱ 20 Hours • 25 Lessons</span>
+              <span>⭐ 4.9</span>
+            </div>
+            <h3>Natural Language Processing & Semantic Search</h3>
+            <p>Build text tokenizers, TF-IDF document rankers, and conversational study assistants with Python.</p>
+            <div class="instructor-row">
+              <div class="instructor-info">
+                <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=150&q=80" alt="Dr. Sneha Kapoor">
+                <span>Dr. Sneha Kapoor</span>
+              </div>
+              <a href="player.html" class="btn-outline" style="padding:7px 14px; font-size:0.82rem;">Start →</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- Pure CSS :target Enrollment Modal -->
+  <div id="enroll-modal" class="modal-overlay">
+    <div class="modal-box">
+      <a href="#" class="modal-close" aria-label="Close modal">&times;</a>
+      <span class="badge-pill">Free Student Access</span>
+      <h2 style="margin-bottom:8px;">Start Learning Today</h2>
+      <p style="color:var(--text-muted); font-size:0.92rem; margin-bottom:20px;">
+        Create your student pass to unlock all interactive modules and assessments.
+      </p>
+      <form action="dashboard.html">
+        <div class="form-group">
+          <label for="student-name">Full Name</label>
+          <input type="text" id="student-name" placeholder="Enter your full name" required>
+        </div>
+        <div class="form-group">
+          <label for="student-email">University Email</label>
+          <input type="email" id="student-email" placeholder="student@university.edu" required>
+        </div>
+        <div class="form-group">
+          <label for="track-select">Primary Specialization</label>
+          <select id="track-select">
+            <option>B.Tech CSE — Data Science</option>
+            <option>Full-Stack Web Engineering</option>
+            <option>Artificial Intelligence & ML</option>
+          </select>
+        </div>
+        <button type="submit" class="btn-primary" style="width:100%; justify-content:center; margin-top:8px;">
+          Launch Student Dashboard →
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <footer>
+    <div class="container">
+      <p>EduPulse Capstone Project • Engineered with 100% Pure HTML5 & CSS3 <br>
+    &copy; 2026 EduPulse Learning Platform. All rights reserved By Madhav Vats.</p>
+    </div>
+  </footer>
+
+</body>
+</html>

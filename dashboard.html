@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Analytics Dashboard | EduPulse</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <input type="checkbox" id="theme-toggle" class="sr-only">
+
+  <header class="navbar">
+    <a href="index.html" class="brand">⚡ EduPulse</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Explore Courses</a></li>
+      <li><a href="player.html">Classroom Player</a></li>
+      <li><a href="quiz.html">Skill Assessment</a></li>
+      <li><a href="dashboard.html" class="active">Student Analytics</a></li>
+    </ul>
+    <div class="nav-actions">
+      <label for="theme-toggle" class="theme-btn"></label>
+      <a href="player.html" class="btn-primary">Resume Learning ▶</a>
+    </div>
+  </header>
+
+  <main class="container" style="padding: 36px 0 64px;">
+    
+    <!-- Student Profile Header -->
+    <div class="glass-panel" style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:20px;">
+      <div style="display:flex; align-items:center; gap:18px;">
+        <img src="https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?auto=format&fit=crop&w=200&q=80" alt="Student Avatar" style="width:72px; height:72px; border-radius:50%; object-fit:cover; border:3px solid var(--accent-1);">
+        <div>
+          <span class="badge-pill" style="margin-bottom:6px;">B.Tech CSE (Data Science) • Semester 1</span>
+          <h1 style="font-size:1.65rem;">Welcome back, Scholar!</h1>
+          <p style="color:var(--text-muted); font-size:0.92rem;">14-Day Study Streak 🔥 • Top 5% Cohort Rank</p>
+        </div>
+      </div>
+      <div style="display:flex; gap:12px;">
+        <a href="quiz.html" class="btn-outline">Retake Quiz</a>
+        <a href="index.html#courses" class="btn-primary">+ Add New Track</a>
+      </div>
+    </div>
+
+    <!-- Pure-CSS Conic-Gradient Progress Rings -->
+    <div class="dash-grid">
+      <div class="glass-panel ring-card">
+        <div class="progress-ring" style="--pct: 84; --ring-color: #38bdf8;">
+          <span>84%</span>
+        </div>
+        <div>
+          <h3>Python & Pandas</h3>
+          <p style="color:var(--text-muted); font-size:0.88rem; margin-top:4px;">20 / 24 Lessons Completed</p>
+        </div>
+      </div>
+
+      <div class="glass-panel ring-card">
+        <div class="progress-ring" style="--pct: 92; --ring-color: #10b981;">
+          <span>92%</span>
+        </div>
+        <div>
+          <h3>HTML5 & CSS3 UI</h3>
+          <p style="color:var(--text-muted); font-size:0.88rem; margin-top:4px;">18 / 19 Lessons Completed</p>
+        </div>
+      </div>
+
+      <div class="glass-panel ring-card">
+        <div class="progress-ring" style="--pct: 68; --ring-color: #f472b6;">
+          <span>68%</span>
+        </div>
+        <div>
+          <h3>MySQL Databases</h3>
+          <p style="color:var(--text-muted); font-size:0.88rem; margin-top:4px;">11 / 16 Lessons Completed</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Pure-CSS Weekly Study Activity Chart & Milestones -->
+    <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap:24px; margin-top:24px;">
+      
+      <div class="glass-panel">
+        <h2 style="font-size:1.25rem; margin-bottom:6px;">Weekly Study Focus (Hours)</h2>
+        <p style="color:var(--text-muted); font-size:0.88rem; margin-bottom:16px;">Rendered via CSS Custom Properties &amp; Keyframe Animations</p>
+        
+        <div class="bar-chart">
+          <div class="bar-col">
+            <div class="bar-fill" style="--val: 55;"></div>
+            <span>Mon</span>
+          </div>
+          <div class="bar-col">
+            <div class="bar-fill" style="--val: 75;"></div>
+            <span>Tue</span>
+          </div>
+          <div class="bar-col">
+            <div class="bar-fill" style="--val: 45;"></div>
+            <span>Wed</span>
+          </div>
+          <div class="bar-col">
+            <div class="bar-fill" style="--val: 95;"></div>
+            <span>Thu</span>
+          </div>
+          <div class="bar-col">
+            <div class="bar-fill" style="--val: 80;"></div>
+            <span>Fri</span>
+          </div>
+          <div class="bar-col">
+            <div class="bar-fill" style="--val: 100;"></div>
+            <span>Sat</span>
+          </div>
+          <div class="bar-col">
+            <div class="bar-fill" style="--val: 65;"></div>
+            <span>Sun</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="glass-panel">
+        <h2 style="font-size:1.25rem; margin-bottom:16px;">Earned Micro-Credentials</h2>
+        <div style="display:grid; gap:14px;">
+          <div style="padding:14px; border:1px solid var(--glass-border); border-radius:12px; display:flex; align-items:center; gap:14px;">
+            <span style="font-size:1.8rem;">🏆</span>
+            <div>
+              <strong>Vectorized Data Wrangling</strong>
+              <p style="font-size:0.84rem; color:var(--text-muted);">Scored 96% in Pandas &amp; NumPy Lab</p>
+            </div>
+          </div>
+          <div style="padding:14px; border:1px solid var(--glass-border); border-radius:12px; display:flex; align-items:center; gap:14px;">
+            <span style="font-size:1.8rem;">🎨</span>
+            <div>
+              <strong>Zero-JS Frontend Architect</strong>
+              <p style="font-size:0.84rem; color:var(--text-muted);">Built responsive CSS Grid &amp; Glassmorphism UI</p>
+            </div>
+          </div>
+          <div style="padding:14px; border:1px solid var(--glass-border); border-radius:12px; display:flex; align-items:center; gap:14px;">
+            <span style="font-size:1.8rem;">🗄️</span>
+            <div>
+              <strong>Relational Schema Designer</strong>
+              <p style="font-size:0.84rem; color:var(--text-muted);">Completed 3NF MySQL Normalization Capstone</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>EduPulse Analytics • Pure CSS Conic-Gradient Rings &amp; Animated Bar Charts</p>
+    </div>
+  </footer>
+
+</body>
+</html>

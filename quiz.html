@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interactive Assessment | EduPulse</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <input type="checkbox" id="theme-toggle" class="sr-only">
+
+  <header class="navbar">
+    <a href="index.html" class="brand">⚡ EduPulse</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Explore Courses</a></li>
+      <li><a href="player.html">Classroom Player</a></li>
+      <li><a href="quiz.html" class="active">Skill Assessment</a></li>
+      <li><a href="dashboard.html">Student Analytics</a></li>
+    </ul>
+    <div class="nav-actions">
+      <label for="theme-toggle" class="theme-btn"></label>
+      <a href="dashboard.html" class="btn-primary">View Analytics →</a>
+    </div>
+  </header>
+
+  <main class="container quiz-container">
+    <div style="text-align:center; margin-bottom:36px;">
+      <span class="badge-pill">Pure-CSS Instant Evaluation Engine</span>
+      <h1 style="font-size:2.2rem; margin-bottom:10px;">Module 02: Data Science Mastery Quiz</h1>
+      <p style="color:var(--text-muted);">Select an option below to trigger immediate state-based explanation banners—powered purely by CSS <code>:checked</code> selectors.</p>
+    </div>
+
+    <!-- Question 1 -->
+    <div class="question-card">
+      <h3>1. Which Pandas method removes rows containing missing (NaN) values along the default axis?</h3>
+      
+      <input type="radio" name="q1" id="q1a" class="sr-only opt-wrong">
+      <label for="q1a" class="option-label">A) df.fillna(0)</label>
+
+      <input type="radio" name="q1" id="q1b" class="sr-only opt-correct">
+      <label for="q1b" class="option-label">B) df.dropna()</label>
+
+      <input type="radio" name="q1" id="q1c" class="sr-only opt-wrong">
+      <label for="q1c" class="option-label">C) df.isnull().sum()</label>
+
+      <div class="quiz-feedback feedback-correct">
+        ✅ Correct! <code>df.dropna()</code> drops rows with any missing values by default (<code>axis=0</code>).
+      </div>
+      <div class="quiz-feedback feedback-wrong">
+        ❌ Not quite. <code>fillna()</code> replaces missing values rather than removing rows, and <code>isnull()</code> returns a boolean mask. Try selecting option B!
+      </div>
+    </div>
+
+    <!-- Question 2 -->
+    <div class="question-card">
+      <h3>2. In relational database normalization, what does Third Normal Form (3NF) eliminate?</h3>
+      
+      <input type="radio" name="q2" id="q2a" class="sr-only opt-wrong">
+      <label for="q2a" class="option-label">A) Primary keys from lookup tables</label>
+
+      <input type="radio" name="q2" id="q2b" class="sr-only opt-wrong">
+      <label for="q2b" class="option-label">B) All foreign key relationships</label>
+
+      <input type="radio" name="q2" id="q2c" class="sr-only opt-correct">
+      <label for="q2c" class="option-label">C) Transitive functional dependencies between non-key attributes</label>
+
+      <div class="quiz-feedback feedback-correct">
+        ✅ Spot on! 3NF ensures every non-prime attribute depends strictly on the primary key, eliminating transitive dependencies.
+      </div>
+      <div class="quiz-feedback feedback-wrong">
+        ❌ Incorrect. Foreign keys are essential in normalized schemas. Look for the option addressing transitive dependencies.
+      </div>
+    </div>
+
+    <!-- Question 3 -->
+    <div class="question-card">
+      <h3>3. Which CSS3 function creates circular progress rings using angular color stops without SVG or JavaScript?</h3>
+      
+      <input type="radio" name="q3" id="q3a" class="sr-only opt-correct">
+      <label for="q3a" class="option-label">A) conic-gradient()</label>
+
+      <input type="radio" name="q3" id="q3b" class="sr-only opt-wrong">
+      <label for="q3b" class="option-label">B) linear-gradient()</label>
+
+      <input type="radio" name="q3" id="q3c" class="sr-only opt-wrong">
+      <label for="q3c" class="option-label">C) backdrop-filter()</label>
+
+      <div class="quiz-feedback feedback-correct">
+        ✅ Excellent! <code>conic-gradient()</code> sweeps colors around a center point, making it ideal for pure-CSS donut and progress rings.
+      </div>
+      <div class="quiz-feedback feedback-wrong">
+        ❌ Incorrect. <code>linear-gradient()</code> transitions along a straight line, while <code>backdrop-filter()</code> applies blur effects.
+      </div>
+    </div>
+
+    <div style="text-align:center; margin-top:32px;">
+      <a href="dashboard.html" class="btn-primary">Submit & Inspect Mastery Analytics →</a>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>EduPulse Assessment Engine •Interactive Feedback</p>
+    </div>
+  </footer>
+
+</body>
+</html>
